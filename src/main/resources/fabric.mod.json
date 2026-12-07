@@ -3,7 +3,7 @@
 	"id": "damage-additonal-mod",
 	"version": "${version}",
 	"name": "Damage Additonal Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Gain attack damage with each mob kill. Finish a chain of three kills within ten seconds of each preceding kill to double the third reward.",
 	"authors": [
 		"Me!"
 	],
